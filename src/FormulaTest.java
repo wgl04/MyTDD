@@ -12,8 +12,7 @@ class FormulaTest {
 
     @Test
     void Test001() {
-        Assertions.assertEquals(1, Formula
-                .formula(0, 0, 1));
+        Assertions.assertEquals(1, Formula.formula(0, 0, 1));
     }
 
     @Test
@@ -24,5 +23,10 @@ class FormulaTest {
     @Test
     void Test012 () {
         Assertions.assertEquals(3, Formula.formula(0, 1, 2));
+    }
+
+    @Test
+    void Test022() {
+        Assertions.assertEquals(4, Formula.formula(0, 2, 2));
     }
 }
