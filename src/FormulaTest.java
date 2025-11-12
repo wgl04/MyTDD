@@ -29,4 +29,9 @@ class FormulaTest {
     void Test022() {
         Assertions.assertEquals(4, Formula.formula(0, 2, 2));
     }
+
+    @Test
+    void Test122 () {
+        Assertions.assertEquals(5, Formula.formula(1, 2, 2));
+    }
 }
