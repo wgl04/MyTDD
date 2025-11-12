@@ -10,4 +10,9 @@ class FormulaTest {
         Assertions.assertEquals(0, Formula.formula(0, 0, 0));
     }
 
+    @Test
+    void Test001() {
+        Assertions.assertEquals(1, Formula
+                .formula(0, 0, 1));
+    }
 }
