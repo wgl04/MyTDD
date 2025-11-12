@@ -20,4 +20,9 @@ class FormulaTest {
     void Test002 () {
         Assertions.assertEquals(2, Formula.formula(0, 0, 2));
     }
+
+    @Test
+    void Test012 () {
+        Assertions.assertEquals(3, Formula.formula(0, 1, 2));
+    }
 }
