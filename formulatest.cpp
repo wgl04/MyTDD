@@ -19,3 +19,7 @@ void FormulaTest::Test20() {
 void FormulaTest::Test30() {
     QCOMPARE(-1, Formula::formula(3, 0));
 }
+
+void FormulaTest::Test22() {
+    QCOMPARE(1.0 / 2.0 * 2 * pow(3, 1.0 / 2), Formula::formula(2, 2));
+}
