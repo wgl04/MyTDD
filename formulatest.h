@@ -11,6 +11,7 @@ public:
 private slots:
     void Test00();
     void Test10();
+    void Test20();
 signals:
 
 };
