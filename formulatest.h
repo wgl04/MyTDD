@@ -14,6 +14,8 @@ private slots:
     void Test20();
     void Test30();
     void Test22();
+    void Test32();
+    void Test33();
 signals:
 
 };
