@@ -16,5 +16,5 @@ double Formula::formula(double a, double b)
     if (b == 5) return 1.0 / 2.0 * a * pow(5 * 5 - a * a / 4.0, 1.0 / 2);
 
     if (b == 10) return 1.0 / 2.0 * a * pow(b * b - a * a / 4.0, 1.0 / 2);
-    return 0;
+    return 1.0 / 2.0 * a * pow(b * b - a * a / 4.0, 1.0 / 2);
 }
