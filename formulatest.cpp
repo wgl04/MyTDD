@@ -31,3 +31,7 @@ void FormulaTest::Test32() {
 void FormulaTest::Test33() {
     QCOMPARE((1.0 / 2.0 * 3) * pow(3 * 3 - 3 * 3 / 4.0, 1.0 / 2), Formula::formula(3, 3));
 }
+
+void FormulaTest::Test35() {
+    QCOMPARE(1.0 / 2.0 * 3 * pow(5 * 5 - 3 * 3 / 4.0, 1.0 / 2), Formula::formula(3, 5));
+}
