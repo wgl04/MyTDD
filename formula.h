@@ -5,7 +5,7 @@
 class Formula
 {
 public:
-    Formula();
+    static double formula(double a, double b);
 };
 
 #endif // FORMULA_H

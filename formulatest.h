@@ -8,7 +8,8 @@ class FormulaTest : public QObject
     Q_OBJECT
 public:
     explicit FormulaTest(QObject *parent = nullptr);
-
+private slots:
+    void Test00();
 signals:
 
 };

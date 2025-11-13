@@ -1,5 +1,7 @@
+#include <QtTest/QTest>
+#include <iostream>
+#include "math.h"
+#include "formula.h"
+#include "formulatest.h"
 
-int main(int argc, char *argv[])
-{
-
-}
+QTEST_MAIN(FormulaTest)

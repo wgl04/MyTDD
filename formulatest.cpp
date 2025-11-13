@@ -1,6 +1,9 @@
 #include "formulatest.h"
+#include "formula.h"
+#include <QtTest/QtTest>
 
-FormulaTest::FormulaTest(QObject *parent) : QObject(parent)
-{
+FormulaTest::FormulaTest(QObject *parent) : QObject(parent){}
 
+void FormulaTest::Test00() {
+    QCOMPARE(0, Formula::formula(0, 0));
 }
