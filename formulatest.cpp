@@ -7,3 +7,7 @@ FormulaTest::FormulaTest(QObject *parent) : QObject(parent){}
 void FormulaTest::Test00() {
     QCOMPARE(0, Formula::formula(0, 0));
 }
+
+void FormulaTest::Test10() {
+    QCOMPARE(-1, Formula::formula(1, 0));
+}
